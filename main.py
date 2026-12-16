@@ -8,8 +8,8 @@ You need: 200 g soy wax flakes, 16 g fragrance blend (8% load),
 one CD-12 cotton wick with sticker, a heatproof pouring jug.
 
 Blend the 16 g from the public notes: rich mahogany 6 g, black
-teakwood 5 g, dark oak 3 g, frosted lavender 2 g. The woods lead;
-lavender is just the cool lift on top, never soapy.
+teakwood 5 g, dark oak 3 g, frosted lavender 2 g. Woods lead;
+lavender is only a cool lift, never soapy.
 
 1. Stick the wick dead centre in the jar; hold it straight with a
 pencil laid across the rim.
@@ -21,9 +21,8 @@ never direct heat) to 75 C. Take it off the heat.
 5. Cure 10-14 days before the first burn; soy needs the wait for
 the woods to come through.
 
-Burn safety: trim the wick to 5 mm before every burn, burn at most
-4 hours at a time on a heatproof surface, and never leave it lit
-unattended or near curtains.
+Burn safety: trim wick to 5 mm before every burn, burn at most
+4 hours on a heatproof surface, never leave lit unattended.
 """
 
 
